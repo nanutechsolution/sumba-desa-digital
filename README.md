@@ -53,8 +53,7 @@ tidak perlu `npm install`, tidak perlu build**. Cukup:
    `index.html` dan `app.js` dari `_template`, serta `config.js` dan `README.md` dari folder aplikasi ini.
 2. Jalankan server statis lokal, salah satunya:
    - Pakai ekstensi **Live Server** di VS Code: klik kanan `index.html` → *Open with Live Server*; atau
-   - Dari terminal di folder aplikasi: `python -m http.server 8000` lalu buka `http://localhost:8000`; atau
-   - Dari terminal di folder aplikasi: `npx serve .` (bila Node.js sudah terpasang) lalu buka URL yang ditampilkan.
+   - Dari terminal di folder aplikasi: `python -m http.server 8000` lalu buka `http://localhost:8000`.
 3. Buka alamat tersebut di browser. Data contoh akan langsung tampil dan tersimpan lokal
    di browser tersebut.
 
@@ -149,4 +148,4 @@ SumbaDesa Digital adalah bagian dari keluarga aplikasi SumbaSuite untuk usaha da
 lokal di Sumba. Repo saudaranya antara lain `sumba-stay-pms` (pengelolaan properti/penginapan),
 `sumba-tour-booking` (pemesanan tur dan perjalanan), `sumba-tenun-pos` (kasir/POS untuk tenun ikat),
 dan `sumba-ternak` (manajemen ternak). Semua aplikasi saudara memakai engine generik yang sama
-dan dirancang hemat data serta tetap berjalan saat sinyal/interinternet tidak stabil.
+dan dirancang hemat data serta tetap berjalan saat sinyal/internet tidak stabil.
